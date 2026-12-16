@@ -1,0 +1,10 @@
+{
+  "name": "Monkey-team",
+  "packVersion": "1.0.2",
+  "minecraftVersion": "1.21.1",
+  "loader": "NeoForge",
+  "loaderVersion": "21.1.267",
+  "changelog": [
+    "Проверка обновлений через GitHub. Моды и настройки не изменились."
+  ]
+}
