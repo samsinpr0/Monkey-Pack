@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve exact bytes for manifest SHA-256 verification.
+/mods/** -text
+/config/** -text
