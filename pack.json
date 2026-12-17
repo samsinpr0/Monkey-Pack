@@ -1,6 +1,6 @@
 {
   "name": "Monkey-team",
-  "packVersion": "2.0.0",
+  "packVersion": "2.0.5",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
   "loaderVersion": "21.1.267",
