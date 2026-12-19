@@ -1,11 +1,10 @@
 {
-  "packVersion": "2.0.5",
-  "packVersion": "2.0.0",
+  "packVersion": "2.0.6",
   "minecraftVersion": "1.21.1",
   "loader": "NeoForge",
   "loaderVersion": "21.1.267",
   "changelog": [
-    "Проверка обновлений через GitHub. Моды и настройки не изменились."
+    "Monkey Skins заменяет Quick Skin. Настраивайте скин и плащ в каталоге Monkey Launcher 1.8.0."
   ],
   "files": [
     {
@@ -855,6 +854,12 @@
       "size": 77962748
     },
     {
+      "path": "mods/MonkeySkins-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/samsinpr0/Monkey-Pack/main/mods/MonkeySkins-1.0.0.jar",
+      "sha256": "405c681fa9bd63f82e4b25ad29989ed32bafecb9ae2cba440e224f354e87074b",
+      "size": 9515
+    },
+    {
       "path": "mods/MoogsStructureLib-neoforge-1.21.1-3.3.1.jar",
       "url": "https://raw.githubusercontent.com/samsinpr0/Monkey-Pack/main/mods/MoogsStructureLib-neoforge-1.21.1-3.3.1.jar",
       "sha256": "f3ed1be05117d706a96a3f0d6a7a975d156eff69d705bd16ab47fafde846ec22",
@@ -973,12 +978,6 @@
       "url": "https://raw.githubusercontent.com/samsinpr0/Monkey-Pack/main/mods/PuzzlesLib-v21.1.60-mc1.21.1-NeoForge.jar",
       "sha256": "179bcaafb812618834ba82e7f29b15eaee8894f74fb96152a51cfc22ad4f45c4",
       "size": 1442182
-    },
-    {
-      "path": "mods/Quick%20Skin%20-%20NeoForge%20-%201.21.1-2.6.2.4.jar",
-      "url": "https://raw.githubusercontent.com/samsinpr0/Monkey-Pack/main/mods/Quick%2520Skin%2520-%2520NeoForge%2520-%25201.21.1-2.6.2.4.jar",
-      "sha256": "0c085e19253abf099ae2a16706cda621cfa5808848dde54d4e4f2c58d6e0f0c0",
-      "size": 4932632
     },
     {
       "path": "mods/ranged_weapon_api-neoforge-3.0.0%2B1.21.1.jar",
